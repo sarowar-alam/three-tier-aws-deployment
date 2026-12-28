@@ -1,6 +1,6 @@
 # =============================================================================
 #  Case 1a: Multi-server + private subnets + ALB + ACM cert + Route53
-#  Access: https://bmi.ostaddevops.click
+#  Access: https://bmi.sarowar.xyz
 # =============================================================================
 
 locals {

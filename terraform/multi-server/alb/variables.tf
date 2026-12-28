@@ -1,6 +1,6 @@
 variable "aws_profile" {
   type    = string
-  default = "sarowar-ostad"
+  default = "sarowar-own"
 }
 
 variable "region" {
@@ -21,13 +21,13 @@ variable "instance_type" {
 
 variable "iam_instance_profile" {
   type    = string
-  default = "SSM"
+  default = "batch15-SSM-role"
 }
 
 variable "key_name" {
   description = "EC2 key pair name for SSH (optional; SSM is primary access method)"
   type        = string
-  default     = ""
+  default     = "sarowar-own"
 }
 
 variable "db_password" {
@@ -37,15 +37,15 @@ variable "db_password" {
 }
 variable "domain" {
   type    = string
-  default = "bmi.ostaddevops.click"
+  default = "bmi.sarowar.xyz"
 }
 
 variable "route53_zone_id" {
   type    = string
-  default = "Z1019653XLWIJ02C53P5"
+  default = "Z0323767S1I25TB7Y1AT"
 }
 
 variable "acm_cert_arn" {
   type    = string
-  default = "arn:aws:acm:ap-south-1:388779989543:certificate/9eabfa2b-1b15-4b7a-beed-881e00ffe10d"
+  default = "arn:aws:acm:ap-south-1:522632170425:certificate/f81f7bd1-4717-4558-97f4-231d4f005a39"
 }
