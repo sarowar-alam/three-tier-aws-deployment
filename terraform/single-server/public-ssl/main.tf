@@ -2,12 +2,12 @@
 # Access: https://bmi.ostaddevops.click
 
 locals {
-  scenario    = "single-server-public-ssl"
+  scenario = "single-server-public-ssl"
   common_tags = {
     Project   = "bmi-health-tracker"
     Scenario  = local.scenario
     ManagedBy = "terraform"
-  }  
+  }
 }
 
 module "vpc" {
